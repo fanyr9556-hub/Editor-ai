@@ -1,0 +1,36 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "tu-usuario.ia-editor",
+	"name": "IA del Editor",
+	"version": "v1.1.0",
+	"developer": "TuUsuario",
+	"description": "Chat con IA dentro del editor para construir niveles.",
+	"repository": "https://github.com/tu-usuario/ia-editor",
+	"settings": {
+		"api-url": {
+			"name": "URL del endpoint",
+			"description": "Endpoint compatible con OpenAI (/chat/completions).",
+			"type": "string",
+			"default": "https://api.openai.com/v1/chat/completions"
+		},
+		"api-key": {
+			"name": "API Key",
+			"description": "Tu clave. Se guarda en texto plano en los ajustes del mod.",
+			"type": "string",
+			"default": "",
+			"secret": true
+		},
+		"model": {
+			"name": "Modelo",
+			"description": "Ej: gpt-4o-mini, llama-3.3-70b-versatile, qwen2.5-coder.",
+			"type": "string",
+			"default": "gpt-4o-mini"
+		}
+	}
+}
