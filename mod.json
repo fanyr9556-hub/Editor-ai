@@ -6,10 +6,10 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "tu-usuario.ia-editor",
+	"id": "nightmare.ia-editor",
 	"name": "IA del Editor",
 	"version": "v1.1.0",
-	"developer": "TuUsuario",
+	"developer": "nightmare",
 	"description": "Chat con IA dentro del editor para construir niveles.",
 	"repository": "https://github.com/tu-usuario/ia-editor",
 	"settings": {
